@@ -17,3 +17,4 @@ https://github.com/dilantha111/clocal-gcp/tree/storage-poc/examples/cloud-data-s
 At the moment insert bucket JSON API is available for the POC.
 _Since ACL is not mocked yet you have to set up the GCP credentails. https://cloud.google.com/storage/docs/reference/libraries#client-libraries-usage-nodejs_
 ex :- export GOOGLE_APPLICATION_CREDENTIALS="/home/dilantha/gcp-credentials.json"
+alternatively you can use 'gcloud auth application-default login' command to initialize the login.
