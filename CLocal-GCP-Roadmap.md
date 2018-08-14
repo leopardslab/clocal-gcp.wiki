@@ -11,8 +11,9 @@ CLocal GCP is the emulation engine for Google cloud services to mock or test loc
 - [x] Bootstrap the project
 - [x] Add basic services (Cloud Function, Cloud Storage)
 - [x] Provide basic CLI support 
+- [ ] Add CLOUD MEMORYSTORE Support
+- [ ] Add CLOUD ENDPOINTS Support
 - [ ] Add a common CLI support for GCP/Azure
-- [ ] Add Compute Emulator
 - [ ] Add MYSQL Service Emulator
 - [ ] [Click here for Improvements and features](https://github.com/cloudlibz/clocal-gcp/wiki/Improvements-and-Suggested-features)
 
